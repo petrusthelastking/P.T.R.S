@@ -20,7 +20,7 @@ export function AboutFooter() {
           <div className="flex flex-row flex-wrap gap-4 items-center">
             {/* Email Langsung Button */}
             <a
-              href="mailto:hello@ptrs.dev"
+              href="mailto:alleviateog@gmail.com"
               className="inline-flex items-center gap-2 px-6 py-3.5 bg-white text-[#1a1a1a] hover:bg-[#eae8e4] font-bold text-xs uppercase tracking-wider rounded-full transition-all duration-300 shadow-md hover:shadow-lg active:scale-95 shrink-0 group"
             >
               <Mail className="w-4 h-4 text-accent-red" />
@@ -29,11 +29,12 @@ export function AboutFooter() {
 
             {/* Minta Resume Penelitian */}
             <a
-              href="mailto:hello@ptrs.dev?subject=Request%20for%20Research%20Resume"
+              href="/CV%20Petrus%20Tyang%20A.R.pdf"
+              download="CV Petrus Tyang A.R.pdf"
               className="inline-flex items-center gap-2 px-6 py-3.5 bg-zinc-900 border border-zinc-800 hover:border-zinc-700 text-white font-bold text-xs uppercase tracking-wider rounded-full transition-all duration-300 active:scale-95 shrink-0 group"
             >
               <ArrowUpRight className="w-4 h-4 text-accent-red group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-300" />
-              <span>Minta Resume Penelitian</span>
+              <span>Download Resume</span>
             </a>
 
             {/* Lihat Proyek Button */}
@@ -54,8 +55,8 @@ export function AboutFooter() {
           &copy; {currentYear} P<span className="text-accent-red">.</span>T<span className="text-accent-red">.</span>R<span className="text-accent-red">.</span>S &mdash; Blockchain Developer & Researcher.
         </span>
         <div className="flex items-center gap-6">
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">GitHub</a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
+          <a href="https://github.com/petrusthelastking" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">GitHub</a>
+          <a href="https://linkedin.com/in/petrus-rosario" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
         </div>
       </div>
     </section>

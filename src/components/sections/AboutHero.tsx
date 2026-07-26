@@ -123,15 +123,15 @@ export function AboutHero() {
             {/* Action Buttons */}
             <div className="flex flex-row flex-wrap gap-4">
               <a
-                href="mailto:hello@ptrs.dev"
+                href="mailto:alleviateog@gmail.com"
                 className="inline-flex items-center gap-2 px-6 py-3 bg-[#1a1a1a] hover:bg-accent-red text-white font-bold text-xs uppercase tracking-wider rounded-full transition-all duration-350 shadow-md hover:shadow-lg active:scale-95 shrink-0 group"
               >
                 <Mail className="w-4 h-4" />
                 <span>Hubungi Saya</span>
               </a>
               <a
-                href="/cv-ptrs.pdf"
-                download
+                href="/CV%20Petrus%20Tyang%20A.R.pdf"
+                download="CV Petrus Tyang A.R.pdf"
                 className="inline-flex items-center gap-2 px-6 py-3 bg-white/60 border border-border-gray hover:border-[#1a1a1a] text-[#1a1a1a] font-bold text-xs uppercase tracking-wider rounded-full transition-all duration-350 active:scale-95 shrink-0"
               >
                 <Download className="w-4 h-4" />

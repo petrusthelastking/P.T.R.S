@@ -23,7 +23,7 @@ export default function Home() {
         "image": "https://ptrsdev.com/logo.png",
         "sameAs": [
           "https://github.com/petrusthelastking",
-          "https://linkedin.com"
+          "https://linkedin.com/in/petrus-rosario"
         ],
         "knowsAbout": [
           "Blockchain Development",

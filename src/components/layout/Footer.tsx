@@ -29,13 +29,13 @@ export function Footer() {
             <div className="flex flex-col sm:grid sm:grid-cols-2 gap-4">
               {/* 1. Email */}
               <a
-                href="mailto:hello@ptrs.dev"
+                href="mailto:alleviateog@gmail.com"
                 className="flex items-center justify-between p-4 bg-zinc-900 border border-zinc-800 rounded-xl hover:border-accent-red hover:bg-zinc-800 transition-all duration-300"
               >
                 <div className="flex items-center gap-3">
                   <Mail className="w-5 h-5 text-accent-red" />
                   <span className="text-xs font-bold tracking-wider text-white">
-                    hello@ptrs.dev
+                    alleviateog@gmail.com
                   </span>
                 </div>
                 <ChevronRight className="w-4 h-4 text-zinc-500" />
@@ -43,7 +43,7 @@ export function Footer() {
 
               {/* 2. LinkedIn */}
               <a
-                href="https://linkedin.com"
+                href="https://linkedin.com/in/petrus-rosario"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-between p-4 bg-zinc-900 border border-zinc-800 rounded-xl hover:border-accent-red hover:bg-zinc-800 transition-all duration-300"
@@ -59,7 +59,7 @@ export function Footer() {
 
               {/* 3. GitHub */}
               <a
-                href="https://github.com"
+                href="https://github.com/petrusthelastking"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-between p-4 bg-zinc-900 border border-zinc-800 rounded-xl hover:border-accent-red hover:bg-zinc-800 transition-all duration-300"
@@ -75,7 +75,8 @@ export function Footer() {
 
               {/* 4. Resume */}
               <a
-                href="mailto:hello@ptrs.dev?subject=Request%20for%20Resume"
+                href="/CV%20Petrus%20Tyang%20A.R.pdf"
+                download="CV Petrus Tyang A.R.pdf"
                 className="flex items-center justify-between p-4 bg-zinc-900 border border-zinc-800 rounded-xl hover:border-accent-red hover:bg-zinc-800 transition-all duration-300"
               >
                 <div className="flex items-center gap-3">
@@ -97,7 +98,7 @@ export function Footer() {
           </span>
           <div className="flex items-center gap-6">
             <a
-              href="https://github.com"
+              href="https://github.com/petrusthelastking"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-white transition-colors p-1"
@@ -109,7 +110,7 @@ export function Footer() {
               </svg>
             </a>
             <a
-              href="https://linkedin.com"
+              href="https://linkedin.com/in/petrus-rosario"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-white transition-colors p-1"
