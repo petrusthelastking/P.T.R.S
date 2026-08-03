@@ -6,17 +6,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Static routes
   const staticRoutes = [
-    "",
-    "/about",
-    "/portfolio",
-    "/library",
-    "/library/riset-blockchain",
-    "/library/riset-blockchain/analisis-blockchain-sui",
-  ].map((route) => ({
-    url: `${baseUrl}${route}`,
+    { route: "", priority: 1.0, changeFrequency: "daily" as const },
+    { route: "/about", priority: 0.9, changeFrequency: "weekly" as const },
+    { route: "/portfolio", priority: 0.9, changeFrequency: "weekly" as const },
+    { route: "/library", priority: 0.8, changeFrequency: "weekly" as const },
+    { route: "/library/riset-blockchain", priority: 0.85, changeFrequency: "weekly" as const },
+    { route: "/library/riset-blockchain/analisis-blockchain-sui", priority: 0.9, changeFrequency: "monthly" as const },
+    { route: "/library/riset-blockchain/analisis-blockchain-celestia", priority: 0.9, changeFrequency: "monthly" as const },
+  ].map((item) => ({
+    url: `${baseUrl}${item.route}`,
     lastModified: new Date(),
-    changeFrequency: "weekly" as const,
-    priority: route === "" ? 1.0 : 0.8,
+    changeFrequency: item.changeFrequency,
+    priority: item.priority,
   }));
 
   // Dynamic portfolio routes
@@ -25,8 +26,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}/portfolio/${project.slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
-    priority: 0.6,
+    priority: 0.7,
   }));
 
   return [...staticRoutes, ...dynamicPortfolioRoutes];
 }
+

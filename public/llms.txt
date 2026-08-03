@@ -1,0 +1,40 @@
+# Petrus Tyang Agung Rosario (ptrsdev)
+
+> Professional Portfolio, Technical Research & System Architecture Documentation of Petrus Tyang Agung Rosario (ptrsdev) — Blockchain Developer, Researcher, and Distributed Systems Engineer based in Indonesia.
+
+## About & Entity Information
+- **Full Name**: Petrus Tyang Agung Rosario
+- **Alias / Handle**: ptrsdev
+- **Primary Role**: Blockchain Developer & Researcher, Distributed Systems Specialist, IoT Engineer
+- **Location**: Indonesia
+- **Official Website**: https://ptrsdev.com
+- **Specializations**: SUI Move Smart Contracts, Rust, Solidity, High-Throughput Distributed Systems, LXC/Docker Containerization, IoT Edge Computing (ESP32/Go).
+
+## Technical Core Competencies
+- **Blockchain & Smart Contracts**: Sui Move (object-centric data model, programmable transaction blocks, shared/owned objects), Move VM, Solidity (EVM), Rust, Web3.js, Mysten Labs SUI SDK.
+- **Distributed Systems & Backend**: Go (Golang), Change Data Capture (CDC), gRPC, REST APIs, Microservices, LXC container orchestration, Docker, Linux Systems Programming.
+- **Internet of Things (IoT)**: ESP32, C/C++, MQTT protocol, Sensor Telemetry, Edge Analytics.
+- **Frontend & Design**: Next.js (App Router), React, TypeScript, Tailwind CSS, Custom UI Design Systems, Micro-animations.
+
+## Primary Research Publications
+- **Deep Dive SUI Blockchain Technical Analysis**
+  - **URL**: https://ptrsdev.com/library/riset-blockchain/analisis-blockchain-sui
+  - **Summary**: Comprehensive empirical research analyzing SUI Move, the object-centric data model, Mysticeti/Bullshark DAG-based consensus engine, sub-second finality, containerized multi-node localnet deployment, TPS/latency benchmarking under stress load, and validator node chaos engineering. Includes bilingual (Indonesian & English) full PDF reports.
+- **Celestia Modular Blockchain Data Availability Analysis**
+  - **URL**: https://ptrsdev.com/library/riset-blockchain/analisis-blockchain-celestia
+  - **Summary**: Technical research report evaluating Celestia's Data Availability (DA) sampling, Tendermint consensus, erasure coding, and modular rollup integration.
+
+## Key Projects & Engineering Work
+- **AuditChain Gateway & Infrastructure** (`/portfolio/auditchain`)
+  - Enterprise-grade blockchain audit logging system using Change Data Capture (CDC) with Go backend and SUI/EVM smart contract immutability.
+- **SUI Move Smart Contracts & Benchmarking Suite** (`/portfolio/sui-smart-contracts`)
+  - Production-ready Sui Move modules evaluating parallel execution fast-paths for owned objects vs shared object lock contention.
+- **Smart Farming IoT & Telemetry Platform** (`/portfolio/smart-farming-iot`)
+  - Real-time IoT monitoring system integrating ESP32 edge sensors, MQTT broker, and decentralized telemetry data logging.
+
+## Important Site Links
+- **Home**: https://ptrsdev.com
+- **About Petrus Rosario**: https://ptrsdev.com/about
+- **Portfolio Showcase**: https://ptrsdev.com/portfolio
+- **Research Library**: https://ptrsdev.com/library/riset-blockchain
+- **SUI Research Report**: https://ptrsdev.com/library/riset-blockchain/analisis-blockchain-sui

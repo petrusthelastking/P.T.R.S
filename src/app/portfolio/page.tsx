@@ -4,9 +4,28 @@ import { PortfolioList } from "@/components/sections/PortfolioList";
 import { PortfolioFooter } from "@/components/sections/PortfolioFooter";
 
 export const metadata: Metadata = {
-  title: "Portfolio",
-  description: "Daftar lengkap proyek blockchain, smart contracts, decentralized applications (dApp), dan sistem IoT yang dibangun oleh Petrus Rosario (ptrsdev).",
+  title: "Portofolio Proyek Blockchain & Smart Contracts | ptrsdev",
+  description: "Showcase proyek blockchain, Sui Move smart contracts, AuditChain, decentralized applications (dApp), dan platform IoT buatan Petrus Rosario (ptrsdev).",
+  keywords: [
+    "Portofolio Blockchain",
+    "Smart Contract Portfolio",
+    "Sui Move Projects",
+    "AuditChain",
+    "IoT Telemetry Project",
+    "Petrus Rosario Portfolio"
+  ],
+  alternates: {
+    canonical: "https://ptrsdev.com/portfolio",
+  },
+  openGraph: {
+    title: "Portofolio Proyek Blockchain & Smart Contracts | ptrsdev",
+    description: "Proyek unggulan blockchain, smart contract SUI Move, AuditChain, dan IoT buatan Petrus Rosario (ptrsdev).",
+    url: "https://ptrsdev.com/portfolio",
+    siteName: "ptrsdev Portfolio",
+    images: [{ url: "/logo.png", alt: "ptrsdev Portfolio Showcase" }],
+  },
 };
+
 
 export default function PortfolioPage() {
   return (

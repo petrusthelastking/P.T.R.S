@@ -4,9 +4,27 @@ import { LibraryIntro } from "@/components/sections/LibraryIntro";
 import { AboutFooter } from "@/components/sections/AboutFooter";
 
 export const metadata: Metadata = {
-  title: "Library & Research Hub",
-  description: "Perpustakaan riset blockchain, analisis protokol kriptografi, keamanan smart contract, dan dokumentasi teknis mendalam dari Petrus Rosario (ptrsdev).",
+  title: "Perpustakaan Riset & Dokumentasi Teknis Blockchain | ptrsdev",
+  description: "Pusat riset akademis & teknis blockchain, analisis SUI Move, konsensus Mysticeti, Celestia Data Availability, dan dokumen sistem terdistribusi Petrus Rosario (ptrsdev).",
+  keywords: [
+    "Library Riset Blockchain",
+    "Riset Blockchain Indonesia",
+    "Dokumentasi SUI Move",
+    "Analisis Celestia",
+    "Petrus Rosario Research"
+  ],
+  alternates: {
+    canonical: "https://ptrsdev.com/library",
+  },
+  openGraph: {
+    title: "Perpustakaan Riset & Dokumentasi Teknis Blockchain | ptrsdev",
+    description: "Pusat riset akademis & analisis teknis blockchain, konsensus Mysticeti, dan Data Availability oleh Petrus Rosario.",
+    url: "https://ptrsdev.com/library",
+    siteName: "ptrsdev Research Library",
+    images: [{ url: "/logo.png", alt: "ptrsdev Library & Research Hub" }],
+  },
 };
+
 
 export default function LibraryPage() {
   return (

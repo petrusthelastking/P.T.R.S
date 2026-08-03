@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Big_Shoulders, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+import { JsonLd, getPersonJsonLd, getWebSiteJsonLd } from "@/components/common/JsonLd";
 
 const bigShoulders = Big_Shoulders({
   variable: "--font-big-shoulders",
@@ -28,6 +29,8 @@ export const metadata: Metadata = {
     "Blockchain Researcher",
     "Smart Contract Developer",
     "Solidity Developer",
+    "Move Language Developer",
+    "SUI Move Developer",
     "Web3 Developer",
     "IoT Engineer Indonesia",
     "SUI Blockchain Research",
@@ -35,6 +38,10 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Petrus Tyang Agung Rosario", url: "https://ptrsdev.com" }],
   creator: "Petrus Tyang Agung Rosario",
+  publisher: "ptrsdev",
+  alternates: {
+    canonical: "https://ptrsdev.com",
+  },
   icons: {
     icon: "/logo.png",
     shortcut: "/logo.png",
@@ -59,7 +66,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "ptrsdev | Blockchain Developer & Researcher",
-    description: "Portofolio profesional Petrus Rosario (ptrsdev)",
+    description: "Portofolio profesional Petrus Rosario (ptrsdev) - Blockchain Developer & Researcher.",
     images: ["/logo.png"],
   },
   robots: {
@@ -83,8 +90,11 @@ export default function RootLayout({
   return (
     <html lang="id" className="scroll-smooth" suppressHydrationWarning>
       <body className={`${bigShoulders.variable} ${plusJakartaSans.variable} font-sans min-h-screen bg-sand antialiased text-[#1a1a1a]`}>
+        <JsonLd data={getPersonJsonLd()} />
+        <JsonLd data={getWebSiteJsonLd()} />
         {children}
       </body>
     </html>
   );
 }
+

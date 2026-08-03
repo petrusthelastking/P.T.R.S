@@ -18,6 +18,7 @@ import {
 import { Header } from "@/components/layout/Header";
 import { blockchainProjects, uiProjects, generalProjects } from "@/data/portfolioData";
 import { ScrollReveal } from "@/components/common/ScrollReveal";
+import { JsonLd, getProjectJsonLd, getBreadcrumbJsonLd } from "@/components/common/JsonLd";
 
 const allProjects = [...blockchainProjects, ...uiProjects, ...generalProjects];
 
@@ -32,22 +33,38 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const project = allProjects.find((p) => p.slug === slug);
   if (!project) return {};
 
+  const url = `https://ptrsdev.com/portfolio/${project.slug}`;
+
   return {
-    title: project.title,
-    description: project.desc,
+    title: `${project.title} - Portofolio ptrsdev`,
+    description: `${project.subtitle}: ${project.desc}`,
+    keywords: [project.title, ...project.tech, "Petrus Rosario", "ptrsdev", "Blockchain Portfolio"],
+    authors: [{ name: "Petrus Tyang Agung Rosario", url: "https://ptrsdev.com" }],
+    alternates: {
+      canonical: url,
+    },
     openGraph: {
       title: `${project.title} | ptrsdev`,
       description: project.desc,
       type: "article",
-      url: `https://ptrsdev.com/portfolio/${project.slug}`,
+      url,
+      siteName: "ptrsdev Portfolio",
+      images: [
+        {
+          url: "/logo.png",
+          alt: project.title,
+        }
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: `${project.title} | ptrsdev`,
       description: project.desc,
+      images: ["/logo.png"],
     }
   };
 }
+
 
 export async function generateStaticParams() {
   return allProjects.map((p) => ({
@@ -120,7 +137,16 @@ export default async function ProjectDetailPage({ params }: PageProps) {
 
   return (
     <div className="min-h-screen bg-sand text-[#1a1a1a] selection:bg-accent-red selection:text-white overflow-x-hidden font-sans">
+      <JsonLd data={getProjectJsonLd(project)} />
+      <JsonLd
+        data={getBreadcrumbJsonLd([
+          { name: "Beranda", url: "/" },
+          { name: "Portofolio", url: "/portfolio" },
+          { name: project.title, url: `/portfolio/${project.slug}` }
+        ])}
+      />
       <Header />
+
 
       <main className="w-full">
         {/* Main Details Section */}
