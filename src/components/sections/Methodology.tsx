@@ -27,7 +27,7 @@ export function Methodology() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-end pb-16 border-b border-zinc-800 mb-16">
             <div className="flex flex-col gap-2">
               <span className="text-[11px] font-bold tracking-[0.2em] text-accent-red uppercase">
-                // METHODOLOGY
+                {"// METHODOLOGY"}
               </span>
               <h2 className="font-bebas text-5xl sm:text-6xl md:text-7xl leading-[0.9] text-white tracking-tight uppercase">
                 HOW I <br />
@@ -95,7 +95,7 @@ export function Methodology() {
         <ScrollReveal direction="up" duration={800} delay={100}>
           <div className="mt-16 pt-10 border-t border-zinc-800 grid grid-cols-1 lg:grid-cols-4 gap-8">
             <span className="text-xs font-bold tracking-[0.2em] text-accent-red uppercase">
-              // WHY THIS PROCESS MATTERS
+              {"// WHY THIS PROCESS MATTERS"}
             </span>
             <p className="lg:col-span-3 text-xs sm:text-sm text-zinc-400 leading-relaxed">
               Smart contract bugs tidak seperti bug software biasa — mereka tidak bisa di-patch setelah deployed dan bisa menguras seluruh dana protokol dalam satu transaksi. Proses ini ada karena saya pernah membaca post-mortems dari protokol yang kehilangan jutaan dolar akibat reentrancy attack sederhana yang seharusnya tertangkap di tahap audit.

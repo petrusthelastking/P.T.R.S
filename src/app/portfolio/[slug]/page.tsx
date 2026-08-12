@@ -7,7 +7,6 @@ import {
   Shield, 
   Leaf, 
   FileText, 
-  Zap,
   Palette,
   Flame,
   Laptop,
@@ -254,7 +253,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
               {/* Left Column: Overview */}
               <ScrollReveal direction="up" duration={800} className="flex flex-col items-start">
                 <span className="text-[10px] font-bold tracking-[0.2em] text-[#888] uppercase block mb-2 select-none">
-                  // OVERVIEW
+                  {"// OVERVIEW"}
                 </span>
                 <div className="flex flex-col gap-4 mt-2">
                   {project.overview.map((paragraph, index) => (
@@ -270,7 +269,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
                 {/* Impact Highlight */}
                 <ScrollReveal direction="up" duration={800} delay={50} className="w-full">
                   <span className="text-[10px] font-bold tracking-[0.2em] text-[#888] uppercase block select-none">
-                    // IMPACT
+                    {"// IMPACT"}
                   </span>
                   <div className="border-l-2 border-accent-red pl-4 py-1 italic font-semibold text-sm text-[#333] leading-relaxed mt-4">
                     {project.impact}
@@ -280,7 +279,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
                 {/* Technical Challenges */}
                 <ScrollReveal direction="up" duration={800} delay={120} className="w-full">
                   <span className="text-[10px] font-bold tracking-[0.2em] text-[#888] uppercase block select-none">
-                    // TECHNICAL CHALLENGES
+                    {"// TECHNICAL CHALLENGES"}
                   </span>
                   <div className="flex flex-col gap-5 mt-4">
                     {project.challenges.map((challenge, index) => (
@@ -320,7 +319,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
           <div className="max-w-7xl mx-auto">
             <ScrollReveal direction="up" duration={700}>
               <span className="text-[10px] font-bold tracking-[0.2em] text-[#888] uppercase block select-none">
-                // TECH STACK
+                {"// TECH STACK"}
               </span>
               <div className="flex flex-wrap gap-2 mt-6">
                 {project.tech.map((tag) => (
@@ -342,7 +341,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
             {/* Next Project Block */}
             <div className="flex flex-col items-start gap-1">
               <span className="text-[10px] font-bold text-zinc-400 tracking-[0.15em] uppercase select-none">
-                // NEXT
+                {"// NEXT"}
               </span>
               <Link
                 href={`/portfolio/${project.nextSlug}`}

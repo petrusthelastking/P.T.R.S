@@ -11,7 +11,7 @@ export function Footer() {
           {/* Left Column */}
           <div className="flex flex-col items-start gap-6">
             <span className="text-[11px] font-bold tracking-[0.2em] text-accent-red uppercase">
-              // LET&apos;S COLLABORATE
+              {"// LET&apos;S COLLABORATE"}
             </span>
             <h2 className="font-bebas text-6xl sm:text-7xl md:text-8xl leading-[0.9] text-white tracking-tight uppercase">
               START A PROJECT <br />

@@ -1,0 +1,10 @@
+.git
+.github
+.next
+.agents
+node_modules
+npm-debug.log*
+.env*
+coverage
+PROJECT_AUDIT.md
+opencode-quota

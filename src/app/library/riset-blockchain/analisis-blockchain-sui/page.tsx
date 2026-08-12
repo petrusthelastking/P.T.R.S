@@ -279,7 +279,7 @@ echo "Counter value after recovery: $RECOVERED_VAL"`;
             <div className="flex flex-col gap-3 pb-8 border-b border-border-gray mb-12">
               <div className="flex items-center gap-3">
                 <span className="text-[11px] font-bold tracking-[0.22em] text-accent-red uppercase">
-                  // TECHNICAL RESEARCH REPORT
+                  {"// TECHNICAL RESEARCH REPORT"}
                 </span>
                 <span className="px-2 py-0.5 rounded bg-zinc-200/60 text-zinc-700 font-mono text-[9px] font-bold uppercase tracking-wider">
                   BILINGUAL VERSION (ID / EN)
@@ -366,7 +366,7 @@ echo "Counter value after recovery: $RECOVERED_VAL"`;
               <ScrollReveal direction="up" duration={700} delay={250}>
                 <div className="bg-[#0c0c0c] border border-zinc-850 rounded-3xl p-6 flex flex-col gap-4 text-white shadow-md">
                   <div>
-                    <span className="text-accent-red font-black text-[9px] uppercase tracking-widest mb-1 block">// DOWNLOAD AREA</span>
+                    <span className="text-accent-red font-black text-[9px] uppercase tracking-widest mb-1 block">{"// DOWNLOAD AREA"}</span>
                     <h5 className="font-bebas text-xl uppercase tracking-wide text-white leading-none">
                       {lang === "id" ? "DOKUMEN PDF ASLI" : "ORIGINAL PDF DOCUMENTS"}
                     </h5>
@@ -422,7 +422,7 @@ echo "Counter value after recovery: $RECOVERED_VAL"`;
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-zinc-800">
                       <div>
                         <span className="text-accent-red font-extrabold text-[10px] uppercase tracking-widest block mb-1">
-                          // EXECUTIVE RESEARCH INFOGRAPHIC
+                          {"// EXECUTIVE RESEARCH INFOGRAPHIC"}
                         </span>
                         <h3 className="font-bebas text-2xl sm:text-3xl uppercase tracking-wide text-white leading-none">
                           {lang === "id" ? "ANALISIS PERFORMA & ARSITEKTUR BLOCKCHAIN SUI" : "PERFORMANCE & ARCHITECTURE ANALYSIS OF SUI BLOCKCHAIN"}

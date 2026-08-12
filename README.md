@@ -70,6 +70,16 @@ src/
    npm run start
    ```
 
+## 📦 Delivery Container
+
+Portfolio dibangun sebagai image Docker non-root memakai output Next.js `standalone`.
+
+- Pull request ke `main` menjalankan `npm ci`, lint, build, dan validasi build Docker.
+- Perubahan yang sudah masuk `main` akan menerbitkan image immutable ke GitHub Container Registry (GHCR), ditandai dengan SHA commit.
+- Aplikasi belum dipublikasikan langsung dari workflow ini. Fase berikutnya akan menambahkan manifest Kubernetes yang mereferensikan digest image pertama, melakukan verifikasi privat, lalu mengaktifkan promosi digest otomatis ke repository infrastruktur.
+
+Workflow SSH lama telah dihentikan; deployment production akan dikelola melalui Flux GitOps, bukan login dan menjalankan skrip langsung di server.
+
 ## 📝 Lisensi
 
 Proyek ini bersifat private dan dilindungi hak cipta © 2026 P.T.R.S.

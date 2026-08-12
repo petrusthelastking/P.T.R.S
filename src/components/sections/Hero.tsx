@@ -74,7 +74,7 @@ export function Hero() {
             Building the decentralized future with enterprise blockchain solutions and Web3 applications at scale.
           </p>
           <div className="group inline-flex items-center text-xs font-bold uppercase tracking-wider text-[#1a1a1a] hover:text-accent-red transition-all duration-300 pt-1">
-            <span className="text-[#888] font-normal mr-1.5">//</span>
+            <span className="text-[#888] font-normal mr-1.5">{"//"}</span>
             <Link
               href="#contact"
               className="underline underline-offset-4 decoration-1 hover:text-accent-red hover:decoration-accent-red"
@@ -249,7 +249,7 @@ export function Hero() {
             Building the decentralized future with enterprise blockchain solutions and Web3 applications at scale.
           </p>
           <div className="group inline-flex items-center text-xs font-bold uppercase tracking-wider text-[#1a1a1a] hover:text-accent-red transition-all duration-300">
-            <span className="text-[#888] font-normal mr-1.5">//</span>
+            <span className="text-[#888] font-normal mr-1.5">{"//"}</span>
             <Link
               href="#contact"
               className="underline underline-offset-4 decoration-1 hover:text-accent-red hover:decoration-accent-red"
