@@ -10,7 +10,6 @@ import {
   Activity, 
   Sprout, 
   Cpu, 
-  RefreshCw,
   Palette,
   Flame,
   Laptop,
@@ -83,7 +82,7 @@ export function PortfolioList() {
           <ScrollReveal direction="up" duration={800}>
             <div className="flex flex-col items-start pb-12 border-b border-border-gray mb-12">
               <span className="text-[11px] font-bold tracking-[0.2em] text-[#666] uppercase">
-                // PORTFOLIO
+                {"// PORTFOLIO"}
               </span>
               <h1 className="font-bebas text-6xl sm:text-7xl md:text-8xl font-black text-[#1a1a1a] tracking-tight uppercase leading-none mt-2 select-none">
                 ALL WORK

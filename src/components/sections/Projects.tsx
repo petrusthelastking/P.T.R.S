@@ -14,7 +14,7 @@ export function Projects() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-end pb-16 border-b border-border-gray mb-16">
             <div className="flex flex-col gap-2">
               <span className="text-[11px] font-bold tracking-[0.2em] text-[#666] uppercase">
-                // SELECTED PROJECTS
+                {"// SELECTED PROJECTS"}
               </span>
               <h2 className="font-bebas text-5xl sm:text-6xl md:text-7xl leading-none text-[#1a1a1a] tracking-tight uppercase">
                 CASE STUDIES
@@ -48,7 +48,7 @@ export function Projects() {
         <div className="mt-20">
           <ScrollReveal direction="up" duration={600} className="w-full">
             <span className="text-[10px] font-bold tracking-[0.2em] text-[#666] uppercase block mb-8">
-              // BEYOND BLOCKCHAIN
+              {"// BEYOND BLOCKCHAIN"}
             </span>
           </ScrollReveal>
           

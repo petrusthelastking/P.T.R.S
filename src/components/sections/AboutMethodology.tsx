@@ -12,7 +12,7 @@ export function AboutMethodology() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-end pb-16 border-b border-zinc-800 mb-16">
             <div className="flex flex-col gap-2">
               <span className="text-[11px] font-bold tracking-[0.2em] text-accent-red uppercase">
-                // METHODOLOGY
+                {"// METHODOLOGY"}
               </span>
               <h2 className="font-bebas text-5xl sm:text-6xl md:text-7xl leading-[0.9] text-white tracking-tight uppercase">
                 HOW I <br />
@@ -81,7 +81,7 @@ export function AboutMethodology() {
         <ScrollReveal direction="up" duration={800} delay={100}>
           <div className="mt-20 border border-zinc-800/80 rounded-3xl p-8 sm:p-10 bg-zinc-950/20">
             <span className="text-xs font-bold tracking-[0.2em] text-accent-red uppercase block mb-4">
-              // WHY THIS PROCESS MATTERS
+              {"// WHY THIS PROCESS MATTERS"}
             </span>
             <p className="text-xs sm:text-sm text-zinc-450 leading-relaxed font-medium">
               Smart contract tidak seperti perangkat lunak biasa &mdash; tidak bisa ditarik setelah dideploy dan bisa menguras seluruh dana protokol dalam satu transaksi. Proses ini ada karena saya pernah membaca post-mortem dari protokol yang kehilangan jutaan dolar akibat re-entrancy attack sederhana yang seharusnya tertangkap di tahap audit.

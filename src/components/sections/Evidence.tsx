@@ -10,7 +10,7 @@ export function Evidence() {
         <ScrollReveal direction="up" duration={800}>
           <div className="flex flex-col gap-2 pb-16 border-b border-border-gray mb-16">
             <span className="text-[11px] font-bold tracking-[0.2em] text-[#666] uppercase">
-              // EVIDENCE
+              {"// EVIDENCE"}
             </span>
             <h2 className="font-bebas text-5xl sm:text-6xl md:text-7xl leading-none text-[#1a1a1a] tracking-tight uppercase">
               TRACK RECORD
@@ -51,7 +51,7 @@ export function Evidence() {
           <ScrollReveal direction="up" duration={800}>
             <div className="flex flex-col gap-4">
               <span className="text-[11px] font-bold tracking-[0.2em] text-[#666] uppercase">
-                // RESEARCH FOCUS
+                {"// RESEARCH FOCUS"}
               </span>
               <h3 className="font-bold text-lg text-[#1a1a1a]">
                 Blockchain for Data Integrity & Real-World Asset Tokenization
@@ -66,7 +66,7 @@ export function Evidence() {
           <ScrollReveal direction="up" delay={150} duration={800}>
             <div className="flex flex-col gap-4">
               <span className="text-[11px] font-bold tracking-[0.2em] text-[#666] uppercase">
-                // WORKING PRINCIPLE
+                {"// WORKING PRINCIPLE"}
               </span>
               <div className="flex flex-col gap-6">
                 {principles.map((p) => (

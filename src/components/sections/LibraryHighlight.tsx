@@ -14,7 +14,7 @@ export function LibraryHighlight() {
         <div className="lg:col-span-7 flex flex-col items-start gap-6">
           <ScrollReveal direction="up" duration={800}>
             <span className="text-[11px] font-bold tracking-[0.2em] text-zinc-500 uppercase">
-              // KNOWLEDGE REPOSITORY
+              {"// KNOWLEDGE REPOSITORY"}
             </span>
           </ScrollReveal>
           
@@ -76,7 +76,7 @@ export function LibraryHighlight() {
 
                 <div>
                   <span className="text-[9px] font-extrabold uppercase tracking-[0.25em] text-accent-red block mb-2">
-                    // JELAJAHI SEKARANG
+                    {"// JELAJAHI SEKARANG"}
                   </span>
                   <h3 className="font-bebas text-4xl sm:text-5xl leading-none tracking-wide text-[#1a1a1a] uppercase">
                     BUKA REPOSITORI <br />

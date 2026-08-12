@@ -25,7 +25,7 @@ export function AboutPrinciples() {
         <ScrollReveal direction="up" duration={800}>
           <div className="flex flex-col gap-2 pb-12">
             <span className="text-[11px] font-bold tracking-[0.2em] text-[#888] uppercase">
-              // PRINCIPLES
+              {"// PRINCIPLES"}
             </span>
             <h2 className="font-bebas text-5xl sm:text-6xl md:text-7xl leading-none text-[#1a1a1a] tracking-tight uppercase">
               HOW I <br className="sm:hidden" /> THINK

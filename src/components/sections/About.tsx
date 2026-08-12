@@ -10,7 +10,7 @@ export function About() {
           <div className="flex flex-col items-start gap-8">
             <div className="flex flex-col gap-2">
               <span className="text-[11px] font-bold tracking-[0.2em] text-[#666] uppercase">
-                // ABOUT
+                {"// ABOUT"}
               </span>
               <h2 className="font-bebas text-5xl sm:text-6xl md:text-7xl leading-[0.9] text-[#1a1a1a] tracking-tight">
                 NOT JUST A DEV. <br />
@@ -43,7 +43,7 @@ export function About() {
               {/* Who I Am */}
               <div className="flex flex-col gap-2">
                 <span className="text-xs font-bold tracking-widest text-accent-red uppercase">
-                  // WHO I AM
+                  {"// WHO I AM"}
                 </span>
                 <p className="text-sm text-[#444] leading-relaxed font-medium">
                   Saya adalah blockchain developer sekaligus peneliti yang fokus pada satu pertanyaan besar: bagaimana kita membangun sistem di mana kepercayaan tidak lagi bergantung pada satu pihak tunggal yang bisa salah, korup, atau gagal?
@@ -53,7 +53,7 @@ export function About() {
               {/* What I Build */}
               <div className="flex flex-col gap-2">
                 <span className="text-xs font-bold tracking-widest text-accent-red uppercase">
-                  // WHAT I BUILD
+                  {"// WHAT I BUILD"}
                 </span>
                 <p className="text-sm text-[#444] leading-relaxed font-medium">
                   Proyek-proyek saya bergerak di persimpangan antara kriptografi, sistem terdistribusi, dan antarmuka pengguna — dari protokol notarisasi dokumen (BlockNotary), tokenisasi kredit karbon (VeriChain), hingga sistem audit transaksi immutable (AuditChain). Di luar blockchain, saya juga membangun sistem IoT untuk Smart Farming dan Smart Monitoring.
@@ -63,7 +63,7 @@ export function About() {
               {/* How I'm Different */}
               <div className="flex flex-col gap-2">
                 <span className="text-xs font-bold tracking-widest text-accent-red uppercase">
-                  // HOW I&apos;M DIFFERENT
+                  {"// HOW I&apos;M DIFFERENT"}
                 </span>
                 <p className="text-sm text-[#444] leading-relaxed font-medium">
                   Sebagian besar blockchain developer berhenti di layer smart contract. Saya bekerja melintasi seluruh stack — dari desain protokol kriptografis, Solidity/Go chaincode, backend Node.js, hingga dashboard frontend yang terhubung langsung ke chain. Satu titik kontak untuk seluruh arsitektur.

@@ -10,7 +10,7 @@ export function Expertise() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-end pb-16 border-b border-border-gray mb-16">
             <div className="flex flex-col gap-2">
               <span className="text-[11px] font-bold tracking-[0.2em] text-[#666] uppercase">
-                // EXPERTISE
+                {"// EXPERTISE"}
               </span>
               <h2 className="font-bebas text-5xl sm:text-6xl md:text-7xl leading-[0.9] text-[#1a1a1a] tracking-tight uppercase">
                 STACK <br />
@@ -61,7 +61,7 @@ export function Expertise() {
         <ScrollReveal direction="up" duration={800} delay={150}>
           <div className="mt-16 pt-10 border-t border-border-gray grid grid-cols-1 lg:grid-cols-4 gap-8">
             <span className="text-xs font-bold tracking-[0.2em] text-[#666] uppercase">
-              // WHY THIS MATTERS
+              {"// WHY THIS MATTERS"}
             </span>
             <p className="lg:col-span-3 text-xs sm:text-sm text-[#555] leading-relaxed font-medium">
               Sebagian besar blockchain developer hanya beroperasi di layer smart contract. Saya melintasi desain protokol kriptografis, enterprise distributed systems, dan consumer-facing UI — artinya saya bisa merancang sistem, menulis kontrak, membangun dashboard, dan mengamankan server yang menjalankannya.

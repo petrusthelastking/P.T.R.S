@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { FlaskConical, FileText, Notebook, Lightbulb } from "lucide-react";
-import { libraryArticles, activeResearch, LibraryArticle } from "@/data/libraryData";
+import { libraryArticles, activeResearch } from "@/data/libraryData";
 import { ScrollReveal } from "@/components/common/ScrollReveal";
 
 export function LibraryContent() {
@@ -38,7 +38,7 @@ export function LibraryContent() {
             <div className="flex flex-col lg:flex-row lg:items-end justify-between pb-16 border-b border-border-gray mb-16 gap-8">
               <div className="flex flex-col gap-2 max-w-2xl">
                 <span className="text-[11px] font-bold tracking-[0.2em] text-[#888] uppercase">
-                  // KNOWLEDGE BASE
+                  {"// KNOWLEDGE BASE"}
                 </span>
                 <h1 className="font-bebas text-6xl sm:text-7xl md:text-8xl leading-none text-[#1a1a1a] tracking-tight uppercase">
                   LIBRARY
@@ -165,7 +165,7 @@ export function LibraryContent() {
           <div className="lg:col-span-4 flex flex-col gap-2">
             <ScrollReveal direction="up" duration={700}>
               <span className="text-[11px] font-bold tracking-[0.2em] text-accent-red uppercase">
-                // ACTIVE RESEARCH
+                {"// ACTIVE RESEARCH"}
               </span>
               <h2 className="font-bebas text-6xl sm:text-7xl font-extrabold leading-[0.85] tracking-tight uppercase flex flex-col mt-2">
                 <span>SEDANG</span>

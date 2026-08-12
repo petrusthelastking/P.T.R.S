@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { FlaskConical, FileText, Notebook, Lightbulb, ArrowRight, BookOpen, ShieldAlert, Cpu, Sparkles } from "lucide-react";
+import { FlaskConical, FileText, Notebook, Lightbulb, ArrowRight, BookOpen, ShieldAlert, Cpu } from "lucide-react";
 import { ScrollReveal } from "@/components/common/ScrollReveal";
 import { libraryArticles, activeResearch } from "@/data/libraryData";
 
@@ -46,7 +46,7 @@ export function LibraryIntro() {
         <div className="max-w-7xl mx-auto flex flex-col items-start relative z-10">
           <ScrollReveal direction="up" duration={800}>
             <span className="text-[11px] font-bold tracking-[0.2em] text-[#888] uppercase">
-              // WELCOME TO KNOWLEDGE BASE
+              {"// WELCOME TO KNOWLEDGE BASE"}
             </span>
           </ScrollReveal>
           
@@ -84,7 +84,7 @@ export function LibraryIntro() {
           <div className="lg:col-span-5 flex flex-col gap-4">
             <ScrollReveal direction="up" duration={700}>
               <span className="text-[11px] font-bold tracking-[0.2em] text-[#888] uppercase">
-                // OUR CORE VALUES
+                {"// OUR CORE VALUES"}
               </span>
               <h2 className="font-bebas text-5xl sm:text-6xl md:text-7xl leading-none text-[#1a1a1a] tracking-tight uppercase mt-2">
                 MISI &amp; <br />
@@ -147,7 +147,7 @@ export function LibraryIntro() {
           <div className="lg:col-span-4 flex flex-col gap-2">
             <ScrollReveal direction="up" duration={700}>
               <span className="text-[11px] font-bold tracking-[0.2em] text-accent-red uppercase">
-                // ACTIVE RESEARCH RADAR
+                {"// ACTIVE RESEARCH RADAR"}
               </span>
               <h2 className="font-bebas text-6xl sm:text-7xl font-extrabold leading-[0.85] tracking-tight uppercase flex flex-col mt-2">
                 <span>SEDANG</span>
@@ -195,7 +195,7 @@ export function LibraryIntro() {
           <ScrollReveal direction="up" duration={700}>
             <div className="flex flex-col gap-2 mb-16 max-w-xl">
               <span className="text-[11px] font-bold tracking-[0.2em] text-[#888] uppercase">
-                // EMPOWERING THROUGH KNOWLEDGE
+                {"// EMPOWERING THROUGH KNOWLEDGE"}
               </span>
               <h2 className="font-bebas text-5xl sm:text-6xl text-[#1a1a1a] tracking-wide uppercase">
                 EMPAT PILAR REPOSITORI
@@ -261,7 +261,7 @@ export function LibraryIntro() {
           <ScrollReveal direction="up" duration={700}>
             <div className="flex flex-col gap-2 mb-16">
               <span className="text-[11px] font-bold tracking-[0.2em] text-[#888] uppercase">
-                // FEATURED RESEARCH
+                {"// FEATURED RESEARCH"}
               </span>
               <h2 className="font-bebas text-5xl sm:text-6xl text-[#1a1a1a] tracking-wide uppercase">
                 RISET &amp; ANALISIS PILIHAN

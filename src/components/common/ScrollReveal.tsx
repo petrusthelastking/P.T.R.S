@@ -26,9 +26,15 @@ export function ScrollReveal({
 
   useEffect(() => {
     // Check if IntersectionObserver is supported
-    if (typeof window === "undefined" || !("IntersectionObserver" in window)) {
-      setIsVisible(true);
-      return;
+    const supportsIntersectionObserver = typeof window.IntersectionObserver === "function";
+    if (!supportsIntersectionObserver) {
+      const frame = window.requestAnimationFrame(() => {
+        setIsVisible(true);
+      });
+
+      return () => {
+        window.cancelAnimationFrame(frame);
+      };
     }
 
     const observer = new IntersectionObserver(
@@ -74,7 +80,7 @@ export function ScrollReveal({
       return { opacity: 1, transform: "translate(0, 0)" };
     }
 
-    const styles: Record<string, any> = {
+    const styles: React.CSSProperties = {
       opacity: 0,
     };
 
