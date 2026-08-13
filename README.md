@@ -76,9 +76,12 @@ Portfolio dibangun sebagai image Docker non-root memakai output Next.js `standal
 
 - Pull request ke `main` menjalankan `npm ci`, lint, build, dan validasi build Docker.
 - Perubahan yang sudah masuk `main` akan menerbitkan image immutable ke GitHub Container Registry (GHCR), ditandai dengan SHA commit.
-- Aplikasi belum dipublikasikan langsung dari workflow ini. Fase berikutnya akan menambahkan manifest Kubernetes yang mereferensikan digest image pertama, melakukan verifikasi privat, lalu mengaktifkan promosi digest otomatis ke repository infrastruktur.
+- Setelah image baru dipublikasikan, workflow hanya mempromosikan digest ke **staging** melalui Flux GitOps dan memverifikasinya memakai Cloudflare Access service token. Production tidak diubah oleh otomatisasi ini.
 
 Workflow SSH lama telah dihentikan; deployment production akan dikelola melalui Flux GitOps, bukan login dan menjalankan skrip langsung di server.
+
+Detail setup, smoke test Cloudflare Access, serta rollback ada di
+[Automated Staging Release](docs/STAGING-RELEASE-AUTOMATION.md).
 
 ## 📝 Lisensi
 

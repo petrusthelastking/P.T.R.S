@@ -13,6 +13,9 @@ WORKDIR /app
 
 ENV NEXT_TELEMETRY_DISABLED=1
 
+ARG APP_REVISION=unknown
+ENV APP_REVISION=${APP_REVISION}
+
 COPY --from=dependencies /app/node_modules ./node_modules
 COPY . .
 RUN npm run build
@@ -25,6 +28,9 @@ ENV NODE_ENV=production
 ENV NEXT_TELEMETRY_DISABLED=1
 ENV HOSTNAME=0.0.0.0
 ENV PORT=3000
+
+ARG APP_REVISION=unknown
+ENV APP_REVISION=${APP_REVISION}
 
 RUN groupadd --gid 10001 nextjs \
   && useradd --uid 10001 --gid nextjs --create-home --shell /usr/sbin/nologin nextjs
