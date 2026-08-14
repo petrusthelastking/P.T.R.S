@@ -10,10 +10,12 @@ menerapkan perubahan itu ke K3s; CI tidak memiliki kubeconfig maupun akses SSH
 ke VPS.
 
 Setelah reconcile, workflow meminta endpoint non-rahasia `/api/release` pada
-staging dengan Cloudflare Access service token. Endpoint tersebut hanya
-melaporkan revision source yang dibundel ke dalam image. Dengan demikian smoke
-test membuktikan bahwa request mencapai image yang baru, bukan hanya mendapat
-HTTP 200 dari deployment lama.
+staging. Endpoint tersebut hanya melaporkan revision source yang dibundel ke
+dalam image. Cloudflare Access memakai aplikasi terpisah dengan aksi
+**Bypass** yang ruang lingkupnya persis `staging.ptrsdev.com/api/release`;
+seluruh halaman staging lainnya tetap memerlukan autentikasi Access. Dengan
+demikian smoke test membuktikan bahwa request mencapai image yang baru, bukan
+hanya mendapat HTTP 200 dari deployment lama.
 
 Production tidak disentuh oleh workflow ini.
 
@@ -31,24 +33,16 @@ Buat atau gunakan fine-grained PAT khusus otomasi yang:
 
 Token itu tidak memiliki akses ke cluster, Cloudflare, atau repository lain.
 
-### 2. Cloudflare Access service token untuk smoke test
+### 2. Bypass metadata release yang sangat sempit
 
-Di Cloudflare Zero Trust:
+Di Cloudflare Zero Trust, buat aplikasi Access terpisah untuk
+`staging.ptrsdev.com/api/release` dengan policy **Bypass → Everyone**. Path
+ini sengaja hanya mengembalikan hash revision yang tidak rahasia dan tidak
+mengizinkan operasi perubahan apa pun. Jangan memperluas bypass ke `/`,
+`/api/*`, atau hostname staging tanpa path.
 
-1. Buka **Access controls → Service credentials → Service Tokens**.
-2. Buat token bernama `ptrs-portfolio-staging-ci` dengan masa berlaku 90 hari.
-3. Simpan Client ID dan Client Secret sekali saja sebagai Actions secrets pada
-   repository P.T.R.S:
-   - `CLOUDFLARE_ACCESS_CLIENT_ID`
-   - `CLOUDFLARE_ACCESS_CLIENT_SECRET`
-4. Pada aplikasi Access **PTRS Portfolio Staging**, tambahkan policy:
-   - Name: `Allow staging CI service token`
-   - Action: **Service Auth**
-   - Include → **Service Token** → pilih `ptrs-portfolio-staging-ci`
-
-Policy email OTP pemilik tetap ada untuk akses browser. Jangan memilih **Any
-Access Service Token**, karena itu dapat menerima token lain dari akun yang
-sama.
+Policy email OTP pemilik pada aplikasi **PTRS Portfolio Staging** tetap
+melindungi akses browser untuk seluruh halaman lain.
 
 ## Alur dan rollback
 
@@ -58,7 +52,7 @@ P.T.R.S main
   → image GHCR@sha256
   → commit digest staging ke SERVER-CONFIGURE/main
   → Flux deploy staging
-  → Cloudflare Access service-token smoke test /api/release
+  → smoke test metadata publik terbatas /api/release
   → sukses: staging tetap memakai digest baru
   → gagal: workflow meng-commit kembali digest staging sebelumnya
 ```
@@ -70,11 +64,11 @@ menyalin token ke terminal/log untuk memperbaiki release.
 
 Log smoke test hanya menampilkan HTTP status, klasifikasi aman dari respons
 (`json`, `html`, atau `cloudflare-access-html`), dan revision aplikasi yang
-tidak rahasia. Ia tidak pernah menampilkan isi respons maupun Cloudflare Access
-Client Secret.
+tidak rahasia. Ia tidak mencetak isi respons.
 
 ## Rotasi
 
-Sebelum salah satu token berakhir, buat token pengganti, ubah Actions secret,
-uji satu release, lalu revoke token lama. Bila credential terduga bocor,
-revoke segera di GitHub atau Cloudflare dan lakukan rotasi yang sama.
+Sebelum fine-grained PAT GitHub berakhir, buat pengganti dengan cakupan yang
+sama, ubah `SERVER_CONFIGURE_PUSH_TOKEN`, uji satu release, lalu revoke token
+lama. Bila credential terduga bocor, revoke segera di GitHub dan lakukan
+rotasi yang sama.

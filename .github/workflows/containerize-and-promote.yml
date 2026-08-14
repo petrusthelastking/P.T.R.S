@@ -192,16 +192,11 @@ jobs:
           git push origin HEAD:main
           printf 'pushed=true\n' >> "${GITHUB_OUTPUT}"
 
-      - name: Wait for Flux and verify the staged revision through Access
+      - name: Wait for Flux and verify the staged revision through public metadata
         id: smoke
         shell: bash
-        env:
-          CF_ACCESS_CLIENT_ID: ${{ secrets.CLOUDFLARE_ACCESS_CLIENT_ID }}
-          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CLOUDFLARE_ACCESS_CLIENT_SECRET }}
         run: |
           set -euo pipefail
-          test -n "${CF_ACCESS_CLIENT_ID}"
-          test -n "${CF_ACCESS_CLIENT_SECRET}"
 
           response_file="$(mktemp)"
           trap 'rm -f "${response_file}"' EXIT
@@ -210,8 +205,6 @@ jobs:
             : > "${response_file}"
             http_status="$(curl --silent --show-error \
               --connect-timeout 10 --max-time 20 \
-              --header "CF-Access-Client-Id: ${CF_ACCESS_CLIENT_ID}" \
-              --header "CF-Access-Client-Secret: ${CF_ACCESS_CLIENT_SECRET}" \
               --header 'Accept: application/json' \
               --output "${response_file}" \
               --write-out '%{http_code}' \
