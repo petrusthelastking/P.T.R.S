@@ -68,6 +68,9 @@ mengembalikan staging ke digest sebelumnya. Periksa log workflow serta status
 Flux sebelum membuat perubahan baru. Jangan pernah memakai `kubectl edit` atau
 menyalin token ke terminal/log untuk memperbaiki release.
 
+Log smoke test hanya menampilkan HTTP status dan revision aplikasi yang tidak
+rahasia. Ia tidak pernah menampilkan Cloudflare Access Client Secret.
+
 ## Rotasi
 
 Sebelum salah satu token berakhir, buat token pengganti, ubah Actions secret,
