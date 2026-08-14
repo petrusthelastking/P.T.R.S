@@ -5,6 +5,7 @@ on:
     branches: [main]
   push:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -202,21 +203,34 @@ jobs:
           test -n "${CF_ACCESS_CLIENT_ID}"
           test -n "${CF_ACCESS_CLIENT_SECRET}"
 
+          response_file="$(mktemp)"
+          trap 'rm -f "${response_file}"' EXIT
+
           for attempt in $(seq 1 20); do
-            response="$(curl --fail --silent --show-error --location \
+            : > "${response_file}"
+            http_status="$(curl --silent --show-error --location \
               --connect-timeout 10 --max-time 20 \
               --header "CF-Access-Client-Id: ${CF_ACCESS_CLIENT_ID}" \
               --header "CF-Access-Client-Secret: ${CF_ACCESS_CLIENT_SECRET}" \
               --header 'Accept: application/json' \
+              --output "${response_file}" \
+              --write-out '%{http_code}' \
               "${STAGING_RELEASE_URL}" 2>/dev/null || true)"
+            response="$(cat "${response_file}")"
+            actual_revision="$(printf '%s' "${response}" | jq -r '.revision // empty' 2>/dev/null || true)"
 
-            if printf '%s' "${response}" | jq -e --arg revision "${GITHUB_SHA}" \
-              '.revision == $revision' >/dev/null 2>&1; then
+            if [[ "${http_status}" == '200' && "${actual_revision}" == "${GITHUB_SHA}" ]]; then
               printf 'Staging serves the expected revision.\n'
               exit 0
             fi
 
-            printf 'Staging has not reported the expected revision yet (attempt %s/20).\n' "${attempt}"
+            if [[ -n "${actual_revision}" ]]; then
+              printf 'Staging returned HTTP %s with revision %s, expected %s (attempt %s/20).\n' \
+                "${http_status:-transport-error}" "${actual_revision}" "${GITHUB_SHA}" "${attempt}"
+            else
+              printf 'Staging returned HTTP %s without a release revision (attempt %s/20).\n' \
+                "${http_status:-transport-error}" "${attempt}"
+            fi
             sleep 30
           done
 
